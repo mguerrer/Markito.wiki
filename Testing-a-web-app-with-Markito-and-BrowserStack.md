@@ -1,4 +1,12 @@
 # Testing a web app multi-browser on different desktop and Mobile platforms with Markito
+
+One of the most challenging _automation use cases_ appears when you need to check your web app on different browsers and platforms.  In this example we can taste how simple and maintainable this task can be done using Markito providing a single script capable to run on the following platforms and browsers provided by BrowserStack:
+* **Browsers**:  CHROME("Chrome"), EDGE("Edge"), FIREFOX("Firefox"), IE("Internet Explorer"), SAFARI("Safari");
+* **Desktops**: Windows (Local), Windows 10, Windows 11, Mac Ventura.
+* **Mobile**: Google Pixel 3 (Android), iPhone 11 Pro (iOS)
+
+Markito seamlessly uses Selenium (3.14) and Appium (client 6.0.0) behind the scenes the help you on concentrate on writing your workflows across your web app.   This example is build on Java 11 with JUnit 5.
+
 <pre><code>
 public class MultiBrowserTests extends MarkitoWebDriver {
     
