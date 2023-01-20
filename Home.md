@@ -33,3 +33,4 @@ This project is tested using [BrowserStack](https://www.browserstack.com/) on We
 Please review the information we are providing:
 * [1-About Markito](https://github.com/mguerrer/Markito/wiki/1-About-Markito)
 * [2-Getting started with Markito](https://github.com/mguerrer/Markito/wiki/2-Getting-started-with-Markito)
+* [3-Debugging with Markito](https://github.com/mguerrer/Markito/wiki/3-Debugging-with-Markito)
