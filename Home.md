@@ -1,16 +1,16 @@
 ![Markito logo](https://github.com/mguerrer/Markito/blob/main/images/Markito-100.png)
 
 Markito is a Selenium/Appium Webdriver wrapper written in Java to make easiest:
-## 1. Support web, native and hybrid app automation on different platforms.
+### 1. Support web, native and hybrid app automation on different platforms.
    * Automator can run SAME script for WEB App on browsers (Chrome, Firefox, Edge, IE, Safari) running over Windows, Linux, Android and iOS. _Implemented in v0.7_
    * Automator can run SAME script for NATIVE (or HYBRYD) App for Windows, Android and iOS. _v0.8_
 
-## 2. Make coding simple, maintainable, concise and readable.
+### 2. Make coding simple, maintainable, concise and readable.
    *  This wrapper has been designed to extend script style using [Selenese](https://ui.vision/rpa/docs/selenium-ide) alike commands. Similar ideas can be found on framework [Helium](https://github.com/mherrmann/selenium-python-helium) and [Easyium](https://pypi.org/project/easyium/) for Python.
    *  Simplified timeout management.
       * W3C webdriver standard provides timeout management at session level, page level, JS script level and element level (implicit and explicit). Markito uses a single implicit timeout parameter to set all levels. _Implemented in v0.7_
 
-## 3. Improved maintenance and usage through:
+### 3. Improved maintenance and usage through:
    * Isolation if test code from changes on Java, Selenium and Appium frameworks providing an extra layer of abstraction.
    * Automatic drivers update and download during local testing. _Implemented in v0.7_
    * Easy debug: Colorful text logging in console and highlighting for web elements helps on rapid debug.  Both can be disabled for runtime. _Implemented in v0.7_
