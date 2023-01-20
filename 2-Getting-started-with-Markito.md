@@ -28,4 +28,17 @@ Open the local folder with VS Code and open **Test Explorer** to run tests.   Su
 
 ## Your first Web App test
 ### Step 1: Create a void test that can run
+Markito project is using JUnit 5, but you can use any other framework you want.
 1. Create a new java class file named `Test1.java` under folder `~\src\test\java\cl\set\markito\samples\MarkitoWebApp`.
+2. Extend your class as <code>public class Test1 extends MarkitoWebApp</code> and add your test:
+<pre><code>
+import cl.set.markito.framework.MarkitoWebApp;
+
+public class Test1 extends MarkitoWebApp {
+    @Test
+    @DisplayName("My first Markito Test.")
+    public void TestMarkito() {
+        
+    }
+}
+</pre></code>
