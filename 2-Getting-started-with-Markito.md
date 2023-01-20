@@ -17,3 +17,15 @@ Please do the following:
 
 >> <code>scripts/uploadSampleAppsToBrowserstack.bat</code>
 </pre>
+
+That's it!! 
+
+## Running examples
+### Maven
+The simplest way to try is using Maven.  On console in your local folder type <code>mvn clean test</code>.
+### Visual Studio Code
+Open the local folder with VS Code and open **Test Explorer** to run tests.   Suggested to review the samples provided please read [HERE](https://github.com/mguerrer/Markito/wiki/4-Samples).
+
+## Your first Web App test
+### Step 1: Create a void test that can run
+1. Create a new java class file named `Test1.java` under folder `~\src\test\java\cl\set\markito\samples\MarkitoWebApp`.
