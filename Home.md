@@ -24,7 +24,7 @@ Markito is a Selenium/Appium Webdriver wrapper written in Java to make easiest:
 It is an implementation of the [Bot pattern](https://www.selenium.dev/documentation/test_practices/design_strategies/#bot-pattern) Inspired by Selenese concise grammar and written in Java 11, using Selenium Java client 3.141.59, and Appium client 6.0.0.  
 Testing has been made in local Windows 10/Ubuntu and Chrome browser, also Android and iOS by using BrowserStack.
 
-## Sponsors
+# Sponsors
 This project is tested using [BrowserStack](https://www.browserstack.com/) on Web and Mobile automation.
 
 ![BrowserStack](https://github.com/mguerrer/Markito/blob/main/images/browserstacklogo.png)
