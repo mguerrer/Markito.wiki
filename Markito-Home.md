@@ -1,18 +1,24 @@
 ![Markito logo](https://github.com/mguerrer/Markito/blob/main/images/Markito-100.png)
 # Markito v0.7 (Work in progress towards v1.0)
 A Selenium/Appium Webdriver wrapper written in Java to make easiest:
-1. Support web, native and hybrid app automation on different platforms.
-   * Automator can run SAME script for WEB App on browsers (Chrome, Firefox, Edge, IE, Safari) running over Windows, Linux, Android and iOS.
-   * Automator can run SAME script for NATIVE (or HYBRYD) App for Windows, Android and iOS.
-2. Make coding simple, concise and readable.
+## 1. Support web, native and hybrid app automation on different platforms.
+   * Automator can run SAME script for WEB App on browsers (Chrome, Firefox, Edge, IE, Safari) running over Windows, Linux, Android and iOS. _Implemented in v0.7_
+   * Automator can run SAME script for NATIVE (or HYBRYD) App for Windows, Android and iOS. _v0.8_
+## 2. Make coding simple, maintainable, concise and readable.
    *  This wrapper has been designed to extend script style using [Selenese](https://ui.vision/rpa/docs/selenium-ide) alike commands. Similar ideas can be found on framework [Helium](https://github.com/mherrmann/selenium-python-helium) and [Easyium](https://pypi.org/project/easyium/) for Python.
    *  Simplified timeout management.
-      * W3C webdriver standard provides timeout management at session level, page level, JS script level and element level (implicit and explicit). Markito uses a single implicit timeout parameter to set all levels.
-3. Provide an extra layer of abstraction over webdriver and appium (or others in the future) to isolate your test code from changes on those frameworks.
-4. Improved maintenance and usage through:
-   * Automatic drivers update and download.
-   * Flakyness reduction with multiple locators and retry disciplines.
-   * Garbage collection and thread safety.
+      * W3C webdriver standard provides timeout management at session level, page level, JS script level and element level (implicit and explicit). Markito uses a single implicit timeout parameter to set all levels. _Implemented in v0.7_
+## 3. Isolate your test code from changes on Java, Selenium and Appium frameworks providing an extra layer of abstraction.
+
+## 4. Improved maintenance and usage through:
+   * Automatic drivers update and download during local testing. _Implemented in v0.7_
+   * Easy debug: Colorful text logging in console and highlighting for web elements helps on rapid debug.  Both can be disabled for runtime. _Implemented in v0.7_
+   * Flakyness reduction with multiple locators and retry disciplines. _v1.0_
+   * Garbage collection and thread safety. _v1.0_
+   * Native support for cloud browsers and devices providers:
+       ** Browserstack support. _Implemented in v0.7_
+       ** Saucelabs support. (TBD)
+       ** Others
 
 It is an implementation of the [Bot pattern](https://www.selenium.dev/documentation/test_practices/design_strategies/#bot-pattern) Inspired by Selenese concise grammar and written in Java 11, using Selenium Java client 3.141.59, and Appium client 6.0.0.  
 Testing has been made in local Windows 10/Ubuntu and Chrome browser, also Android and iOS by using BrowserStack.
@@ -31,27 +37,15 @@ In the case of Java (one the most used OOP languages) to automate using webdrive
    *  driver.manage().window().maximize(); // maximize();
    *  element.findElement(By.cssSelector("...")).click(); // click( element );
 
-## Features so far
-1. Test use cases:
-    * TUC01- Test web app in Chrome, Edge, Firefox, IE in local (Windows and Linux).
-
-2. MarkitoDriver factory provides an ease to use API to build and manage sessions for the most common scenarios.  if you want some other you can build a driver object and inject to Markito* API objects.
-
-5. Colorful text logging in console and highlighting for web elements helps on rapid debug.  Both can be disabled for runtime.
-6. Easy support for headless execution.
 ## Next steps
-1. Test use cases:
-    * TUC02- Test web app in Chrome, Edge, Firefox, IE in remote (BrowserStack).
-    * TUC03- Test web app in Chrome in Android and iOS devices.
-    * TUC04- Test native mobile app in Android and iOS.
-    * TUC05- Test native desktop app in Windows
-1. Add automated testings.
-2. Refactoring to comply with OOD patterns.
-3. Thread safe for parallel execution.
-4. Update to latest versions of selenium, appium and other dependencies.
-5. Garbage collection for browsers and webdrivers improving clean execution.
-6. Browserstack native support.
-7. Automated browser drivers download to accomodate to current installed versions.  Build on top of [WebDriverManager](https://bonigarcia.dev/webdrivermanager/#webdriver-builder).
+1. **New Test use cases**.: Refactor MarkitoNativeApp to support
+    * Test native mobile app in Android and iOS.
+    * Test native desktop app in Windows
+2. **Refactoring **to comply with OOD patterns and add automated testings.
+3. **Thread safe **for parallel execution.
+4. **Update **to latest versions of selenium, appium and other dependencies.
+5. **Clean execution** on local testing Garbage collection for browsers and webdrivers.
+6. Automated browser drivers download to accomodate to current installed versions.  Build on top of [WebDriverManager](https://bonigarcia.dev/webdrivermanager/#webdriver-builder).
 
 ## Hello world
 With Markito you'll be writing code in minutes, creating a super readable code, making you productive and improving code maintainability. This is the way your Hello World code will look like this with Markito:
