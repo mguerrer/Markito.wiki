@@ -12,7 +12,8 @@ Please do the following:
 2. In order to provide access to your account, please define the following environment variables:
 <code>BSUSERNAME="username"</code> and <code>BSPASSWORD="Access Key"</code>
 3. In order to setup some example applications on your Browserstack account please using console go to repo root folder and run:
-
+<pre>
 >> <code>scripts/downloadSampleApps.bat</code>
 
 >> <code>scripts/uploadSampleAppsToBrowserstack.bat</code>
+</pre>
