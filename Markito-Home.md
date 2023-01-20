@@ -27,7 +27,7 @@ Testing has been made in local Windows 10/Ubuntu and Chrome browser, also Androi
 ## Sponsors
 This project is tested using [BrowserStack](https://www.browserstack.com/) on Web and Mobile automation.
 
-![BrowserStack](/images/browserstacklogo.png)
+![BrowserStack](https://github.com/mguerrer/Markito/blob/main/images/browserstacklogo.png)
 
 ## Why Markito?
 Using a high level programming language to support scripting can be a good idea to provide easy support for complex interactions (e.g. access a DB or interact with OS), however this can produce obscure and hard to maintain test code because the difficulty to read and understand.  This also can cause the need for 'expert programmers only' to addapt or extend.  
