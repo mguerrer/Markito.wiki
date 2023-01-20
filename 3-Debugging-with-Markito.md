@@ -9,37 +9,8 @@ One of the key features of Markito is the easiness of debug your tests.  To allo
 Markito provides a very simple logging in console that indicates you all the commands and values executed on the browser driver during execution to help you on debug on any platform you are running your automation.
 
 ### Example of output
+This is an example of normal execution.
+![](https://github.com/mguerrer/Markito/blob/main/images/FF-Log.png)
 
-Markito WebDriver started.
-
-Creating Markito WEB session on browser Chrome on device iPhone 11 Pro iOS
-
-Capabilities: 
-
--browserstack.appium_version:1.21.0
-
--browserstack.deviceName:iPhone 11 Pro
-
--browserstack.idleTimeout:30
-
--browserstack.local:false
-
--browserstack.osVersion:15
-
-ene. 13, 2023 10:57:40 A. M. org.openqa.selenium.remote.ProtocolHandshake createSession
-
-INFORMACIÓN: Detected dialect: W3C
-
-Get [https://www.google.cl]...done!!!
-
-SendKeys Markito to object By.name: q...done!
-
-Finding elements By.tagName: h3...found 12 elements.
-
-Markito's Bar & Grill - Warrenville, IL
-
-Markito (@markito_pr) • Instagram photos and videos
-
-Markito Fitness & Nutrition: Helping You Achieve Greater Health
-
-Markito - Themes - WordPress.org
+This is an example of error messages.
+![](
