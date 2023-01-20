@@ -10,7 +10,7 @@ Markito provides a very simple logging in console that indicates you all the com
 
 ### Example of output
 This is an example of normal execution.
-![](https://github.com/mguerrer/Markito/blob/main/images/FF-Log.png)
+![](https://github.com/mguerrer/Markito/blob/main/images/IE-Log.png)
 
 This is an example of error messages.
-![](
+![](https://github.com/mguerrer/Markito/blob/main/images/FF-Log.png)
