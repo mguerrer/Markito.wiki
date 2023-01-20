@@ -5,10 +5,11 @@ In order to use Markito in your machine you will need to prepare following next 
 3. [Maven](https://maven.apache.org/install.html).
 
 ## Preparing for run
-In order to run mobile testing you have to download sample application provided by BrowserStack and allocate in this folder.
+Please download this repository using <code>git clone https://github.com/mguerrer/Markito.git</code> in a lcoal folder.
 
 Please do the following:
-1. On console go to repo root folder and run:
-
-`curl  "https://www.browserstack.com/app-automate/sample-apps/android/LocalSample.apk" --output apps/LocalSample.apk`
-`curl  "https://www.browserstack.com/app-automate/sample-apps/ios/LocalSample.ipa" --output apps/LocalSample.ipa`
+1. You will need a [Browserstack](https://www.browserstack.com/) account to run some tests and samples. If you don't have an account, please create a free subscription and get your **username** and **Access Key**.
+2. In order to provide access to your account, please define the following environment variables:
+<code>BSUSERNAME="username"</code>
+<code>BSPASSWORD="Access Key"</code>
+On console go to repo root folder and run:
