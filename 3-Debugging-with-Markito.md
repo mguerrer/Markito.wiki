@@ -6,11 +6,11 @@ One of the key features of Markito is the easiness of debug your tests.  To allo
 ![](https://github.com/mguerrer/Markito/blob/main/images/Debug%20in%20VS%20Code.png)
 
 ## Debugging execution
-Markito provides a very simple logging in console that indicates you all the commands and values executed on the browser driver during execution to help you on debug on any platform you are running your automation.
+Markito provides a very simple logging in console that indicates you all the commands and values executed on the browser driver during execution to help you on debug on any platform you are running your automation.  This will simplify your debug on local machine and also in CI/CD tools.
 
 ### Example of output
 This is an example of normal execution.
 ![](https://github.com/mguerrer/Markito/blob/main/images/IE-Log.png)
 
-This is an example of error messages.
-![](https://github.com/mguerrer/Markito/blob/main/images/FF-Log.png)
+This is an example of error message.
+![](https://github.com/mguerrer/Markito/blob/main/images/FF-LogError.png)
