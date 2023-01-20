@@ -35,3 +35,4 @@ Please review the information we are providing:
 * [2-Getting started with Markito](https://github.com/mguerrer/Markito/wiki/2-Getting-started-with-Markito)
 * [3-Debugging with Markito](https://github.com/mguerrer/Markito/wiki/3-Debugging-with-Markito)
 * [4-Samples](https://github.com/mguerrer/Markito/wiki/4-Samples)
+* [5-Managing devices in Markito](https://github.com/mguerrer/Markito/wiki/5-Managing-devices-in-Markito)
