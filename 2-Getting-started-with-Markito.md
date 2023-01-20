@@ -3,6 +3,7 @@ In order to use Markito in your machine you will need to prepare following next 
 1. Windows 10 or 11, Linux, Mac.
 2. Java SDK 11+.
 3. [Maven](https://maven.apache.org/install.html).
+4. Browsers Chrome, Edge, Firefox, IE.
 
 ## Preparing for run
 Please download this repository using <code>git clone https://github.com/mguerrer/Markito.git</code> in a local folder.
@@ -39,6 +40,26 @@ public class Test1 extends MarkitoWebApp {
     @DisplayName("My first Markito Test.")
     public void TestMarkito() {
         
+    }
+}
+</pre></code>
+3. Run it.
+### Step 2: Adding init and close to test case.
+1. Add session init in **CHROME** and **LOCAL machine** and close session, both needed to run using Markito.  
+<pre><code>
+import cl.set.markito.framework.MarkitoWebApp;
+
+public class Test1 extends MarkitoWebApp {
+    @Test
+    @DisplayName("My first Markito Test.")
+    public void TestMarkito() throws Exception {
+        // Arrange
+        setBrowserstackProjectInformation("Markito", "Markito " + getMarkitoVersion(),
+                "Google Search Hello world-Chrome" + "-" + LOCAL_COMPUTER_DEVICE.getName());
+        setAutomaticDriverDownload(true); // Adds automatic driver download on local machine
+        setDriver(openBrowserSessionInDevice(CHROME_BROWSER, LOCAL_COMPUTER_DEVICE)); // Open web session on device
+
+        closeWebSessionInDevice();
     }
 }
 </pre></code>
