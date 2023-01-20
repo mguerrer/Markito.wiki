@@ -63,3 +63,42 @@ public class Test1 extends MarkitoWebApp {
     }
 }
 </pre></code>
+2. Run test.   Now you will see a browser window popup and close.
+
+### Step 3: Add some logic to browse Google search page.
+1. Add the commands get (open a URL), maximize (Maximize the browser window), sendKeys (types an string in a textbox) and click (Simulates click on the search button.  Now the code is as:
+<pre><code>
+package cl.set.markito.samples.MarkitoWebApp;
+
+import org.junit.Test;
+import org.junit.jupiter.api.DisplayName;
+import org.openqa.selenium.By;
+
+import cl.set.markito.framework.MarkitoWebApp;
+
+public class Test1 extends MarkitoWebApp {
+    @Test
+    @DisplayName("My first Markito Test.")
+    public void TestMarkito() throws Exception {
+        // Arrange
+        setBrowserstackProjectInformation("MyProject", "MyBuild",
+                "My first Markito Test" + "-" + LOCAL_COMPUTER_DEVICE.getName());
+        setAutomaticDriverDownload(true); // Adds automatic driver download on local machine
+        setDriver(openBrowserSessionInDevice(CHROME_BROWSER, LOCAL_COMPUTER_DEVICE)); // Open web session on device
+
+        // Act
+        get("http://www.google.com"); // Open search page
+        maximize();
+        
+        // Search "Hello world!!" string
+        sendKeys( By.name("q"), "Hello world!!");
+        click( By.name("btnK"));
+
+        closeWebSessionInDevice();
+    }
+}
+
+</code></pre>
+2. Now run it!!!   You will see the browsers session with actions.    Please note that during execution, Markito put elements you are interacting in YELLOW and also provides log messages in console.   This same example with extensions is provided [HERE](https://github.com/mguerrer/Markito/blob/main/src/test/java/cl/set/markito/samples/MarkitoWebApp/MultiBrowserPlatformTests.java) if you have doubts.
+
+Happy testing!!
