@@ -1,4 +1,4 @@
-![Markito logo](/images/Markito-100.png)
+![Markito logo](https://github.com/mguerrer/Markito/blob/main/images/Markito-100.png)
 # Markito v0.7 (Work in progress towards v1.0)
 A Selenium/Appium Webdriver wrapper written in Java to make easiest:
 1. Support web, native and hybrid app automation on different platforms.
