@@ -38,6 +38,16 @@ In the case of Java (one the most used OOP languages) to automate using webdrive
    *  driver.manage().window().maximize(); // maximize();
    *  element.findElement(By.cssSelector("...")).click(); // click( element );
 
+## Documentation
+For more details on adopting and using Markito on your own automation, please refer to:
+   * [Getting started](https://github.com/mguerrer/Markito/wiki/Getting-started-with-Markito): Details on how to configure your environment to start test and get fun in minutes.
+   * [Samples]():   Some illustating samples to find in this repository to start using in minutes and see the power of Markito.
+ 
+      * [Testing a web app with Markito and BrowserStack](https://github.com/mguerrer/Markito/wiki/Testing-a-web-app-with-Markito-and-BrowserStack): See how to test a web app multi-browser on different desktop and Mobile platforms with Markito.
+
+      * [Managing Mobile apps whilst you are testing your web app on mobiles](): See how to make interact your web test script with apps, whilst you are testing your web app.
+
+   * [Resources()]: Here you will find some scripts and access to web and mobile apps to use whilst you are learning to use for your own purposes.
 ## Next steps
 1. **New Test use cases**.: Refactor MarkitoNativeApp to support
     * Test native mobile app in Android and iOS.
