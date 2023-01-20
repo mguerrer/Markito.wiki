@@ -7,6 +7,7 @@ One of the key features of Markito is the easiness of debug your tests.  To allo
 Markito provides a very simple logging in console that indicates you all the commands and values executed on the browser driver during execution to help you on debug on any platform you are running your automation.
 
 ### Example of output
+
 Markito WebDriver started.
 
 Creating Markito WEB session on browser Chrome on device iPhone 11 Pro iOS
