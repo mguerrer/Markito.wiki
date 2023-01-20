@@ -1,7 +1,5 @@
 ![Markito logo](https://github.com/mguerrer/Markito/blob/main/images/Markito-100.png)
 
-## v0.7 (Work in progress towards v1.0)
-
 ## Why Markito?
 Using a high level programming language to support scripting can be a good idea to provide easy support for complex interactions (e.g. access a DB or interact with OS), however this can produce obscure and hard to maintain test code because the difficulty to read and understand.  This also can cause the need for 'expert programmers only' to addapt or extend.  
 In the case of Java (one the most used OOP languages) to automate using webdriver/appium frameworks (most used), the client implementation makes it hard to learn for testers that are used with tools with scripting/codeless style, that is how test code should be written, ideally with near zero complexity. Even in the case of Java trained programmers setup and start programming can be challenging because:
@@ -11,16 +9,6 @@ In the case of Java (one the most used OOP languages) to automate using webdrive
    *  driver.manage().window().maximize(); // maximize();
    *  element.findElement(By.cssSelector("...")).click(); // click( element );
 
-## Documentation
-For more details on adopting and using Markito on your own automation, please refer to:
-   * [Getting started](https://github.com/mguerrer/Markito/wiki/Getting-started-with-Markito): Details on how to configure your environment to start test and get fun in minutes.
-   * [Samples]():   Some illustating samples to find in this repository to start using in minutes and see the power of Markito.
- 
-      * [Testing a web app with Markito and BrowserStack](https://github.com/mguerrer/Markito/wiki/Testing-a-web-app-with-Markito-and-BrowserStack): See how to test a web app multi-browser on different desktop and Mobile platforms with Markito.
-
-      * [Managing Mobile apps whilst you are testing your web app on mobiles](): See how to make interact your web test script with apps, whilst you are testing your web app.
-
-   * [Resources()]: Here you will find some scripts and access to web and mobile apps to use whilst you are learning to use for your own purposes.
 ## Next steps
 1. **New Test use cases**.: Refactor MarkitoNativeApp to support
     * Test native mobile app in Android and iOS.
@@ -29,7 +17,6 @@ For more details on adopting and using Markito on your own automation, please re
 3. **Thread safe **for parallel execution.
 4. **Update **to latest versions of selenium, appium and other dependencies.
 5. **Clean execution** on local testing Garbage collection for browsers and webdrivers.
-6. Automated browser drivers download to accomodate to current installed versions.  Build on top of [WebDriverManager](https://bonigarcia.dev/webdrivermanager/#webdriver-builder).
 
 ## Hello world
 With Markito you'll be writing code in minutes, creating a super readable code, making you productive and improving code maintainability. This is the way your Hello World code will look like this with Markito:
