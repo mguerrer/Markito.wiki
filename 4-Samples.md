@@ -1,0 +1,1 @@
+Some examples provided will help you a lot to validate how Markito works in minutes.
