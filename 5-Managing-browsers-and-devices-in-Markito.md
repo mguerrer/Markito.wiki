@@ -20,6 +20,7 @@ public interface Browser {
 }
 </code></pre>
 An specific browser is then defined as:
+
 <code><pre>
 public final class Chrome implements Browser {
     public final Browsers name = Browsers.CHROME;
