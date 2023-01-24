@@ -4,7 +4,7 @@ Some examples provided will help you a lot to validate how Markito works in minu
 ## [Testing a web app with Markito and BrowserStack](https://github.com/mguerrer/Markito/wiki/4.1-Testing-a-web-app-with-Markito-and-BrowserStack)
 See how to test a web app multi-browser on different desktop and Mobile platforms with Markito.   This is the main use case provided en v0.7.
 
-## [4.2 Testing a web app using Markito and POM](https://github.com/mguerrer/Markito/wiki/4.2-Testing-a-web-app-using-Markito-and-POM)
+## [Testing a web app using Markito and POM](https://github.com/mguerrer/Markito/wiki/4.2-Testing-a-web-app-using-Markito-and-POM)
 In this sample learn to use Page Object Models inside Markito to get the best of both worlds.
 
 You can review also some internal tests of Markito to get some other coding ideas.
