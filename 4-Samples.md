@@ -1,4 +1,3 @@
-# Samples
 Some examples provided will help you a lot to validate how Markito works in minutes.
 
 ## [Testing a web app with Markito and BrowserStack](https://github.com/mguerrer/Markito/wiki/4.1-Testing-a-web-app-with-Markito-and-BrowserStack)
