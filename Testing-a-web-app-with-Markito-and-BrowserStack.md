@@ -9,10 +9,7 @@ This example is running over Junit 5 framework using a parametized test annotati
     void GoogleSearchTest(Browser browser, Device device) throws Exception {`
 
 ### Injecting test data method
-`     /**
-     * Provides test scenarios for multi-browser and multi-platform testing.
-     */
-    private static Stream<Arguments> webScenarios() {
+`   private static Stream<Arguments> webScenarios() {
         return Stream.of(
             Arguments.of(CHROME_BROWSER, LOCAL_COMPUTER_DEVICE),
             //Arguments.of(FIREFOX_BROWSER, LOCAL_COMPUTER_DEVICE),
