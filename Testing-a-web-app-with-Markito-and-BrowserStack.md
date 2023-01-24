@@ -12,7 +12,7 @@ This example is running over Junit 5 framework using a parametized test annotati
 `   private static Stream<Arguments> webScenarios() {
         return Stream.of(
             Arguments.of(CHROME_BROWSER, LOCAL_COMPUTER_DEVICE),
-            //Arguments.of(FIREFOX_BROWSER, LOCAL_COMPUTER_DEVICE),
+            Arguments.of(FIREFOX_BROWSER, LOCAL_COMPUTER_DEVICE),
             Arguments.of(IE_BROWSER, LOCAL_COMPUTER_DEVICE),
             Arguments.of(EDGE_BROWSER, LOCAL_COMPUTER_DEVICE),
 
