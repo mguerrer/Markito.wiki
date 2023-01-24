@@ -1,1 +1,0 @@
-Markito provides some COTS devices to help you on initial tests.
