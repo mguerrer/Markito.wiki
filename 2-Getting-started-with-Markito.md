@@ -102,3 +102,8 @@ public class Test1 extends MarkitoWebApp {
 2. Now run it!!!   You will see the browsers session with actions.    Please note that during execution, Markito put elements you are interacting in YELLOW and also provides log messages in console.   This same example with extensions is provided [HERE](https://github.com/mguerrer/Markito/blob/main/src/test/java/cl/set/markito/samples/MarkitoWebApp/MultiBrowserPlatformTests.java) if you have doubts.
 
 Happy testing!!
+
+## Using Markito from Maven projects
+In order to use Markito in your own projects, you will need to add the following to your Java project.
+1. Setup your permissions to access Markito repository in Github and add dependencies to pom.xml, please read the following article.
+[working-with-the-apache-maven-registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry)
