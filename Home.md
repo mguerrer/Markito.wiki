@@ -30,6 +30,9 @@ This project is tested using [BrowserStack](https://www.browserstack.com/) on We
 
 ![BrowserStack](https://github.com/mguerrer/Markito/blob/main/images/browserstacklogo.png)
 
+# Latest release
+[v0.7](https://github.com/mguerrer/Markito/packages/1779031?version=0.7)
+
 # Documentation
 Please review the information we are providing:
 * [1-About Markito](https://github.com/mguerrer/Markito/wiki/1-About-Markito)
