@@ -1,6 +1,7 @@
 ![Markito logo](https://github.com/mguerrer/Markito/blob/main/images/Markito-100.png)
 # Markito v0.7
 Markito is a Selenium/Appium Webdriver wrapper written in Java to make easiest:
+
 **1. Support web, native and hybrid app automation on different platforms.**
    * Automator can run SAME script for WEB App on browsers (Chrome, Firefox, Edge, IE, Safari) running over Windows, Linux, Android and iOS. _Implemented in v0.7_
    * Automator can run SAME script for NATIVE (or HYBRYD) App for Windows, Android and iOS. _v0.8_
