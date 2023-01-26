@@ -18,13 +18,13 @@ Cast the current webdriver session to IOSDriver<WebElement>
 
  * **Returns:** 
 
-### `@SuppressWarnings("unchecked") AndroidDriver<WebElement> getAndroidDriver()`
+### `AndroidDriver<WebElement> getAndroidDriver()`
 
 Cast the current webdriver session to AndroidDriver<WebElement>
 
  * **Returns:** 
 
-### `@SuppressWarnings("unchecked") MobileDriver<WebElement> getMobileDriver()`
+### `MobileDriver<WebElement> getMobileDriver()`
 
 Cast the current webdriver session to MobileDriver<WebElement>
 
