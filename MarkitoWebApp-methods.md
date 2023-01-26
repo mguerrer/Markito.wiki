@@ -12,7 +12,7 @@ Indicates whether an specific driver session is to an iOS device.
 
 Indicates whether an specific driver session is to an Android device.
 
-### `@SuppressWarnings("unchecked") IOSDriver<WebElement> getIosDriver()`
+### `IOSDriver<WebElement> getIosDriver()`
 
 Cast the current webdriver session to IOSDriver<WebElement>
 
