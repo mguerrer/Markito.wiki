@@ -1,9 +1,5 @@
 ## Documentation
 
-### `public class MarkitoWebApp extends MarkitoBaseUtils implements WebDriver, WebElement`
-
-Generic interface to drive browsers in desktop and mobile devices. Marcos Guerrero: 12-01-2023
-
 ### `public boolean isIOSDriver() throws Exception`
 
 Indicates whether an specific driver session is to an iOS device.
@@ -67,7 +63,7 @@ Close current webdriver session and collects possible garbage.
 
  * **Exceptions:** `Exception` — 
 
-### `@Override public WebElement findElement(By by)`
+### `public WebElement findElement(By by)`
 
 Find an element in DOM using By locator using webdriver. When debug mode is ON highlights the element to help visual debug.
 
@@ -194,31 +190,31 @@ Find elements by xpath query using Selenium or Appium webdriver.
  * **Parameters:** `xPath` — 
  * **Returns:** A List of WebElements or null if not find any element.
 
-### `@Override public void close()`
+### `public void close()`
 
 Close current window. Is an alias of closeCurrentWindow().
 
  * **See also:** org.openqa.selenium.WebDriver#close()
 
-### `@Override public void get(String url)`
+### `public void get(String url)`
 
 Load a new web page in the current browser window. This is done using an HTTP GET operation, and the method will block until the load is complete. This will follow redirects issued either by the server or as a meta-redirect from within the returned HTML. Should a meta-redirect "rest" for any duration of time, it is best to wait until this timeout is over, since should the underlying page change whilst your test is executing the results of future calls against this interface will be against the freshly loaded page. Synonym for {@link org.openqa.selenium.WebDriver.Navigation#to(String)}.
 
  * **Parameters:** `url` — The URL to load. It is best to use a fully qualified URL
 
-### `@Override public String getCurrentUrl()`
+### `public String getCurrentUrl()`
 
 Get a string representing the current URL that the browser is looking at.
 
  * **Returns:** The URL of the page currently loaded in the browser
 
-### `@Override public String getPageSource()`
+### `public String getPageSource()`
 
 Get the source of the last loaded page. If the page has been modified after loading (for example, by Javascript) there is no guarantee that the returned text is that of the modified page. Please consult the documentation of the particular driver being used to determine whether the returned text reflects the current state of the page or the text last sent by the web server. The page source returned is a representation of the underlying DOM: do not expect it to be formatted or escaped in the same way as the response sent from the web server. Think of it as an artist's impression.
 
  * **Returns:** The source of the current page
 
-### `@Override public String getTitle()`
+### `public String getTitle()`
 
 The title of the current page.
 
@@ -228,7 +224,7 @@ The title of the current page.
 
      if one is not already set
 
-### `@Override public String getWindowHandle()`
+### `public String getWindowHandle()`
 
 Obtains the string handle be used to select the current window.
 
@@ -245,25 +241,25 @@ Sets the browser level of the current page on the browser by using Javascript.
 
  * **Parameters:** `percentage:` — [0-100] value.
 
-### `@Override public Options manage()`
+### `public Options manage()`
 
 Return the manage() interface of webdriver.
 
  * **See also:** org.openqa.selenium.WebDriver#manage()
 
-### `@Override public Navigation navigate()`
+### `public Navigation navigate()`
 
 Return the navigate() interface of webdriver.
 
  * **See also:** org.openqa.selenium.WebDriver#navigate()
 
-### `@Override public void quit()`
+### `public void quit()`
 
 Quits current session.
 
  * **See also:** org.openqa.selenium.WebDriver#quit()
 
-### `@Override public TargetLocator switchTo()`
+### `public TargetLocator switchTo()`
 
 Returns the switch() interface of webdriver.
 
@@ -289,49 +285,49 @@ Factory to create web driver according to the local platform.
  * **Returns:** 
  * **Exceptions:** `Exception` — 
 
-### `@Override public void ClearConsole()`
+### `public void ClearConsole()`
 
 Clears console output.
 
-### `@Override public int RandomNumber(int min, int max)`
+### `public int RandomNumber(int min, int max)`
 
 Return a random integer in range [min,max].
 
-### `@Override public String RandomString(int size)`
+### `public String RandomString(int size)`
 
 Return a random string of max size.
 
-### `@Override public void SetDebugModeOFF()`
+### `public void SetDebugModeOFF()`
 
 Disables println and printf to write to console.
 
-### `@Override public void SetDebugModeON()`
+### `public void SetDebugModeON()`
 
 Enables println and printf to write to console.
 
-### `@Override public boolean checkIfFileIsDownloaded(String fileName)`
+### `public boolean checkIfFileIsDownloaded(String fileName)`
 
 Check if fileName exists in ~/Downloads folder.
 
-### `@Override public void deleteDownloadedFileIfExists(String fileName)`
+### `public void deleteDownloadedFileIfExists(String fileName)`
 
 Deletes a fileName file if it exists in ~/Downloads folder.
 
-### `@Override public boolean deleteFile(String filename)`
+### `public boolean deleteFile(String filename)`
 
 Deletes a fileName file.
 
  * **Returns:** 
 
-### `@Override public int downloadFile(String URL, String targetFilePathname)`
+### `public int downloadFile(String URL, String targetFilePathname)`
 
 Downloads a file from URL to a local file with targetFilePathname.
 
-### `@Override public File[] findFilesByNameRegex(String nameRegex, String folder)`
+### `public File[] findFilesByNameRegex(String nameRegex, String folder)`
 
 Find a list of files with names matching nameRegex in folder.
 
-### `@Override public String readFileToString(String filePath) throws IOException`
+### `public String readFileToString(String filePath) throws IOException`
 
 Reads the filePathname file's content and returns it in a String.
 
@@ -339,7 +335,7 @@ Reads the filePathname file's content and returns it in a String.
 
 Allows user to change output stream device.
 
-### `@Override public boolean waitForFileDownloaded(String fileName, long timeoutInSeconds)`
+### `public boolean waitForFileDownloaded(String fileName, long timeoutInSeconds)`
 
 Waits for fileName file to be present in folder ~/Downloads for timeoutInSeconds seconds. After that period fails.
 
@@ -520,19 +516,19 @@ https://appium.github.io/java-client/io/appium/java_client/HasSessionDetails.htm
 
  * **Returns:** 
 
-### `@Override public boolean isDisplayed()`
+### `public boolean isDisplayed()`
 
 https://appium.github.io/java-client/io/appium/java_client/HasSessionDetails.html
 
  * **Returns:** 
 
-### `@Override public boolean isEnabled()`
+### `public boolean isEnabled()`
 
 https://appium.github.io/java-client/io/appium/java_client/HasSessionDetails.html
 
  * **Returns:** 
 
-### `@Override public boolean isSelected()`
+### `public boolean isSelected()`
 
 https://appium.github.io/java-client/io/appium/java_client/HasSessionDetails.html
 
@@ -1152,7 +1148,7 @@ Queries for available log types.
 
  * **Returns:** A set of available log types.
 
-### `@Override public Set<String> getWindowHandles()`
+### `public Set<String> getWindowHandles()`
 
 Obtains a set of handles for all the current windows.
 
