@@ -1,9 +1,5 @@
 ## Documentation
 
-### `class MarkitoWebApp extends MarkitoBaseUtils implements WebDriver, WebElement`
-
-Generic interface to drive browsers in desktop and mobile devices. Marcos Guerrero: 12-01-2023
-
 ### `boolean isIOSDriver() throws Exception`
 
 Indicates whether an specific driver session is to an iOS device.
