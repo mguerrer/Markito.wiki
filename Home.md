@@ -12,7 +12,7 @@ Markito is a Selenium/Appium Webdriver wrapper written in Java to make easiest:
       * W3C webdriver standard provides timeout management at session level, page level, JS script level and element level (implicit and explicit). Markito uses a single implicit timeout parameter to set all levels. _Implemented in v0.7_
 
 **3. Improved maintenance and usage through:**
-   * Isolation if test code from changes on Java, Selenium and Appium frameworks providing an extra layer of abstraction.
+   * Isolation of test code from changes on Java, Selenium and Appium frameworks providing an extra layer of abstraction.
    * Automatic drivers update and download during local testing. _Implemented in v0.7_
    * Easy debug: Colorful text logging in console and highlighting for web elements helps on rapid debug.  Both can be disabled for runtime. _Implemented in v0.7_
    * Flakyness reduction with multiple locators and retry disciplines. _v1.0_
