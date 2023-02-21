@@ -1,16 +1,16 @@
-## Documentation
+### Documentation
 
-### `public class MarkitoWebApp extends MarkitoBaseUtils`
+#### `public class MarkitoWebApp extends MarkitoBaseUtils`
 
 Generic class to drive browsers in desktop and mobile devices. Marcos Guerrero: 12-01-2023
 
-### `public void setAutomaticDriverDownload(Boolean automaticDriverDownload)`
+#### `public void setAutomaticDriverDownload(Boolean automaticDriverDownload)`
 
 For local execution download/update needed drivers for current installed browser version. This method allows to do (true) or not (false).
 
  * **Parameters:** `automaticDriverDownload:` — true or false
 
-### `public void setBrowserstackProjectInformation(String projectName, String buildName, String testName)`
+#### `public void setBrowserstackProjectInformation(String projectName, String buildName, String testName)`
 
 Setup of BrowserStack dashboard parameters to organize test results.
 
@@ -19,7 +19,7 @@ Setup of BrowserStack dashboard parameters to organize test results.
    * `buildName` — 
    * `testName` — 
 
-### `public WebDriver openBrowserSessionInDevice(Browser browser, Device device) throws Exception`
+#### `public WebDriver openBrowserSessionInDevice(Browser browser, Device device) throws Exception`
 
 Open a webbrowser session in a device.
 
@@ -29,20 +29,20 @@ Open a webbrowser session in a device.
  * **Returns:** 
  * **Exceptions:** `Exception` — 
 
-### `public void closeWebSessionInDevice() throws Exception`
+#### `public void closeWebSessionInDevice() throws Exception`
 
 Close current webdriver session and collects possible garbage.
 
  * **Exceptions:** `Exception` — 
 
-### `public WebElement findElement(By by)`
+#### `public WebElement findElement(By by)`
 
 Find an element in DOM using By locator. When debug mode is ON highlights the element to help visual debug.
 
  * **Parameters:** `by` — 
  * **Returns:** WebElement
 
-### `public List<WebElement> findElements(By by)`
+#### `public List<WebElement> findElements(By by)`
 
 Find all elements within the current page using the given mechanism. This method is affected by the 'implicit wait' times in force at the time of execution. When implicitly waiting, this method will return as soon as there are more than 0 items in the found collection, or will return an empty list if the timeout is reached.
 
@@ -52,25 +52,25 @@ Find all elements within the current page using the given mechanism. This method
    * org.openqa.selenium.By
    * org.openqa.selenium.WebDriver.Timeouts
 
-### `public void get(String url)`
+#### `public void get(String url)`
 
 Load a new web page in the current browser window. This is done using an HTTP GET operation, and the method will block until the load is complete. This will follow redirects issued either by the server or as a meta-redirect from within the returned HTML. Should a meta-redirect "rest" for any duration of time, it is best to wait until this timeout is over, since should the underlying page change whilst your test is executing the results of future calls against this interface will be against the freshly loaded page. Synonym for {@link org.openqa.selenium.WebDriver.Navigation#to(String)}.
 
  * **Parameters:** `url` — The URL to load. It is best to use a fully qualified URL
 
-### `public String getCurrentUrl()`
+#### `public String getCurrentUrl()`
 
 Get a string representing the current URL that the browser is looking at.
 
  * **Returns:** The URL of the page currently loaded in the browser
 
-### `public String getPageSource()`
+#### `public String getPageSource()`
 
 Get the source of the last loaded page. If the page has been modified after loading (for example, by Javascript) there is no guarantee that the returned text is that of the modified page. Please consult the documentation of the particular driver being used to determine whether the returned text reflects the current state of the page or the text last sent by the web server. The page source returned is a representation of the underlying DOM: do not expect it to be formatted or escaped in the same way as the response sent from the web server. Think of it as an artist's impression.
 
  * **Returns:** The source of the current page
 
-### `public String getTitle()`
+#### `public String getTitle()`
 
 The title of the current page.
 
@@ -80,24 +80,24 @@ The title of the current page.
 
      if one is not already set
 
-### `public String getWindowHandle()`
+#### `public String getWindowHandle()`
 
 Obtains the string handle be used to select the current window.
 
-### `public String getWindowHandleByTitle(String title)`
+#### `public String getWindowHandleByTitle(String title)`
 
 Finds in current webdriver windows handles a window with "title" and returns the handle.
 
  * **Parameters:** `title:` — Expected window title.
  * **Returns:** : A window handle or null if not found.
 
-### `public void setZoomLevelOfCurrentPage(int percentage)`
+#### `public void setZoomLevelOfCurrentPage(int percentage)`
 
 Sets the browser level of the browser by using Javascript.
 
  * **Parameters:** `percentage` — 
 
-### `private WebDriver setRemoteWebDrivers(Device device, DesiredCapabilities caps) throws MalformedURLException, Exception`
+#### `private WebDriver setRemoteWebDrivers(Device device, DesiredCapabilities caps) throws MalformedURLException, Exception`
 
 Factory to create remote driver according to the platform.
 
@@ -109,7 +109,7 @@ Factory to create remote driver according to the platform.
    * `MalformedURLException` — 
    * `Exception` — 
 
-### `private WebDriver setLocalWebDrivers(Browser browser) throws Exception`
+#### `private WebDriver setLocalWebDrivers(Browser browser) throws Exception`
 
 Factory to create web driver according to the local platform.
 
@@ -117,78 +117,78 @@ Factory to create web driver according to the local platform.
  * **Returns:** 
  * **Exceptions:** `Exception` — 
 
-### `public void click(WebElement element)`
+#### `public void click(WebElement element)`
 
 Waits for a web element to be clickable and click in it.
 
  * **Parameters:** `element` — 
 
-### `public void click(By locator)`
+#### `public void click(By locator)`
 
 Waits for an element to be clickable located using By and click in it.
 
  * **Parameters:** `locator` — 
 
-### `public void activateApp(String bundleId)`
+#### `public void activateApp(String bundleId)`
 
 driver.activateApp('com.apple.Preferences'); driver.activateApp('io.appium.android.apis'); https://appium.io/docs/en/commands/device/app/activate-app/
 
  * **Parameters:** `bundleId` — 
 
-### `public void installApp(String appPath)`
+#### `public void installApp(String appPath)`
 
 Install the given app onto the device installApp("/Users/johndoe/path/to/app.apk"); https://appium.io/docs/en/commands/device/app/install-app/
 
  * **Parameters:** `appPath` — 
 
-### `public void launchApp()`
+#### `public void launchApp()`
 
 Launch the app-under-test on the device. If the app-under-test (AUT) is closed, or backgrounded, it will launch it. If the AUT is already open, it will background it and re-launch it. iOS tests with XCUITest can also use the mobile: launchApp method. See detailed documentation. launchApp(); https://appium.io/docs/en/commands/device/app/launch-app/
 
  * **Returns:** 
 
-### `public void closeApp()`
+#### `public void closeApp()`
 
 Close an app on device https://appium.io/docs/en/commands/device/app/close-app/
 
-### `public Map<String, String> getAppStringMap()`
+#### `public Map<String, String> getAppStringMap()`
 
 Get app strings https://appium.io/docs/en/commands/device/app/get-app-strings/
 
  * **Returns:** 
 
-### `public Map<String, String> getAppStringMap(String language)`
+#### `public Map<String, String> getAppStringMap(String language)`
 
 Get app strings https://appium.io/docs/en/commands/device/app/get-app-strings/
 
  * **Returns:** 
 
-### `public Map<String, String> getAppStringMap(String language, String stringFile)`
+#### `public Map<String, String> getAppStringMap(String language, String stringFile)`
 
 Get app strings https://appium.io/docs/en/commands/device/app/get-app-strings/
 
  * **Returns:** 
 
-### `public WebDriver context(String name)`
+#### `public WebDriver context(String name)`
 
 Switch the focus of future commands for this driver to the context with the given name. https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/ContextAware.html
 
  * **Parameters:** `name` — 
  * **Returns:** 
 
-### `public Set<String> getContextHandles()`
+#### `public Set<String> getContextHandles()`
 
 Get contexts for Hybrid Apps.
 
  * **Returns:** ContextNames: Obtained contexts from Android driver.
 
-### `public String getContextHandle()`
+#### `public String getContextHandle()`
 
 Get contexts for Hybrid Apps.
 
  * **Returns:** ContextNames: Obtained contexts from Android driver.
 
-### `public void executeJsScript(String script, java.lang.Object... args)`
+#### `public void executeJsScript(String script, java.lang.Object... args)`
 
 Execute a JavaScript script. Please refer to "https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/remote/server/handler/ExecuteScript.html"
 
@@ -196,7 +196,7 @@ Execute a JavaScript script. Please refer to "https://www.selenium.dev/selenium/
    * `script` — 
    * `args` — 
 
-### `public void executeAsynchromousJsScript(String script, String args)`
+#### `public void executeAsynchromousJsScript(String script, String args)`
 
 Execute an asynchronous JavaScript script.
 
@@ -204,110 +204,126 @@ Execute an asynchronous JavaScript script.
    * `script` — 
    * `args` — 
 
-### `public String getValue(By by)`
+#### `public String getValue(By by)`
 
 Get Value of an element located by.
 
  * **Parameters:** `by` — 
 
-### `public <X> X getScreenshotAs(OutputType<X> target)`
+#### `public <X> X getScreenshotAs(OutputType<X> target)`
 
 Gets an screen snapshot and saves to a target outpùt type.
 
  * **Parameters:** `fileWithPath:` — Pathname of the file to be generated.
 
-### `public void getScreenshotAs(String fileWithPath) throws Exception`
+#### `public void getScreenshotAs(String fileWithPath) throws Exception`
 
 Gets an screen snapshot and saves to a file.
 
  * **Parameters:** `fileWithPath:` — Pathname of the file to be generated.
 
-### `public void getScreenSnapshotWithDate(String name) throws Exception`
+#### `public void getScreenSnapshotWithDate(String name) throws Exception`
 
 Takes an screenshot and leaves it in file named TestResults\Name-Date.png
 
  * **Parameters:** `Name:` — The name you want to recognize.
  * **Exceptions:** `Exception` — 
 
-### `public boolean isAppInstalled(String bundleId)`
+#### `public boolean isAppInstalled(String bundleId)`
 
 Check whether the specified app is installed on the device isAppInstalled("com.example.AppName"); https://appium.io/docs/en/commands/device/app/is-app-installed/
 
  * **Parameters:** `bundleId` — 
  * **Returns:** 
 
-### `public boolean isBrowser()`
+#### `public boolean isBrowser()`
 
 https://appium.github.io/java-client/io/appium/java_client/AppiumDriver.html#isBrowser--
 
  * **Returns:** 
 
-### `public boolean isDisplayed( By locator )`
+#### `public boolean isDisplayed( By locator )`
 
 Is this element displayed or not? This method avoids the problem of having to parse an element's "style" attribute. This method will not fail if element is not found, instead will return false.
 
  * **Parameters:** `locator` — 
  * **Returns:** 
 
-### `public boolean isEnabled( By locator )`
+#### `public boolean isEnabled( By locator )`
 
 Is the element currently enabled or not? This will generally return true for everything but disabled input elements. This method will not fail if element is not found, instead will return false.
 
  * **Parameters:** `locator` — 
  * **Returns:** 
 
-### `public boolean isSelected( By locator )`
+#### `public boolean isSelected( By locator )`
 
 Determine whether or not this element is selected or not. This operation only applies to input elements such as checkboxes, options in a select and radio buttons. For more information on which elements this method supports, refer to the specification.
 
  * **Parameters:** `locator` — 
  * **Returns:** 
 
-### `public Location location()`
+#### `public Dimension getSize( By locator ) throws Exception`
+
+What is the width and height of the rendered element? Method will fail if element not found.
+
+ * **Parameters:** `locator` — 
+ * **Returns:** 
+ * **Exceptions:** `Exception` — 
+
+#### `public String getTagName( By locator ) throws Exception`
+
+Get the tag name of this element. Not the value of the name attribute: will return "input" for the element <input name="foo" />. Method will fail if element not found.
+
+ * **Parameters:** `locator` — 
+ * **Returns:** 
+ * **Exceptions:** `Exception` — 
+
+#### `public Location location()`
 
 Gets the physical location (geoloc) of the browser.
 
  * **Returns:** 
 
-### `public void performMultiTouchAction(MultiTouchAction multiAction)`
+#### `public void performMultiTouchAction(MultiTouchAction multiAction)`
 
 Performs multiple TouchAction gestures at the same time, to simulate multiple fingers/touch inputs. See the Webriver 3 spec https://dvcs.w3.org/hg/webdriver/raw-file/default/webdriver-spec.html It's more convenient to call the perform() method of the MultiTouchAction object. All the existing multi touch actions will be wiped out after this method is called.
 
  * **Parameters:** `multiAction` — 
 
-### `public byte[] pullFile(String remotePath)`
+#### `public byte[] pullFile(String remotePath)`
 
 Pull a file from the simulator/device. On iOS the server should have ifuse libraries installed and configured properly for this feature to work on real devices. On Android the application under test should be built with debuggable flag enabled in order to get access to its container on the internal file system.
 
  * **Parameters:** `remotePath` — 
  * **Returns:** 
 
-### `public byte[] pullFolder(String remotePath)`
+#### `public byte[] pullFolder(String remotePath)`
 
 Pull a folder content from the simulator/device. On iOS the server should have ifuse libraries installed and configured properly for this feature to work on real devices. On Android the application under test should be built with debuggable flag enabled in order to get access to its container on the internal file system.
 
  * **Parameters:** `remotePath` — 
  * **Returns:** 
 
-### `public void rotate(ScreenOrientation orientation)`
+#### `public void rotate(ScreenOrientation orientation)`
 
 Set the current browser rotation on device.
 
  * **Returns:** 
 
-### `public void rotate(DeviceRotation rotation)`
+#### `public void rotate(DeviceRotation rotation)`
 
 Set the current browser rotation on device.
 
  * **Returns:** 
 
-### `public DeviceRotation rotation()`
+#### `public DeviceRotation rotation()`
 
 Get the current browser rotation on device.
 
  * **Returns:** 
 
-### `public void sendKeys(By locator, String keys)`
+#### `public void sendKeys(By locator, String keys)`
 
 Simulates typing Keys over an editable element located By.
 
@@ -315,7 +331,7 @@ Simulates typing Keys over an editable element located By.
    * `locator` — 
    * `keys` — 
 
-### `public void sendKeys(WebElement textBox, String keys)`
+#### `public void sendKeys(WebElement textBox, String keys)`
 
 Simulates typing Keys over an editable element located By.
 
@@ -323,13 +339,13 @@ Simulates typing Keys over an editable element located By.
    * `locator` — 
    * `keys` — 
 
-### `public void setLocation(Location location)`
+#### `public void setLocation(Location location)`
 
 Sets the physical location.
 
  * **Parameters:** `location` — 
 
-### `public String getCssValue(WebElement element, String propertyName)`
+#### `public String getCssValue(WebElement element, String propertyName)`
 
 Get the value of a given CSS property. Color values should be returned as rgba strings, so, for example if the "background-color" property is set as "green" in the HTML source, the returned value will be "rgba(0, 255, 0, 1)".
 
@@ -338,7 +354,7 @@ Note that shorthand CSS properties (e.g. background, font, border, border-top, m
  * **Parameters:** `propertyName` — the css property name of the element
  * **Returns:** The current, computed value of the property.
 
-### `public Point getLocation(WebElement element)`
+#### `public Point getLocation(WebElement element)`
 
 Where on the page is the top left-hand corner of the rendered element?
 
@@ -346,75 +362,75 @@ Where on the page is the top left-hand corner of the rendered element?
 
      element
 
-### `public void submit(WebElement element)`
+#### `public void submit(WebElement element)`
 
 If this current element is a form, or an element within a form, then this will be submitted to the remote server. If this causes the current page to change, then this method will block until the new page is loaded.
 
  * **Exceptions:** `NoSuchElementException` — If the given element is not within a form
 
-### `void setTimeouts(long timeOutInSeconds)`
+#### `void setTimeouts(long timeOutInSeconds)`
 
 Establish a unified timeout parameter for implicit waits, page loads and javascripts.
 
  * **Parameters:** `timeOutInSeconds` — 
 
-### `long getTimeouts()`
+#### `long getTimeouts()`
 
 Get a unified timeout parameter for implicit waits, page loads and javascripts.
 
  * **Parameters:** `timeOutInSeconds` — 
 
-### `public String createWindow()`
+#### `public String createWindow()`
 
 Creates a new window, selects it and returns the handler.
 
  * **Parameters:** `windowHandle` — 
 
-### `public void selectWindow(String windowHandle)`
+#### `public void selectWindow(String windowHandle)`
 
 Select the window referred by the window handle.
 
  * **Parameters:** `windowHandle` — 
 
-### `public String waitForNewWindow()`
+#### `public String waitForNewWindow()`
 
 Waits for a new window to be opened and returns its handle during timeOutInSeconds.
 
  * **Returns:** 
 
-### `public String waitForNewWindow(long timeoutSeconds)`
+#### `public String waitForNewWindow(long timeoutSeconds)`
 
 Waits for a new window to be opened and returns its handle.
 
  * **Returns:** 
 
-### `public void waitForNWindows(int NWindows)`
+#### `public void waitForNWindows(int NWindows)`
 
 Waits until the number of opened windows is equal to NWindows.
 
-### `public void waitForNWindows(int NWindows, long timeoutSeconds)`
+#### `public void waitForNWindows(int NWindows, long timeoutSeconds)`
 
 Waits until the number of opened windows is equal to NWindows.
 
-### `public void closeCurrentWindow()`
+#### `public void closeCurrentWindow()`
 
 Close the selected window. Please refer to "https://www.selenium.dev/selenium/docs/api/java/com/thoughtworks/selenium/webdriven/commands/Close.html"
 
-### `public String getText(WebElement element) throws Exception`
+#### `public String getText(WebElement element) throws Exception`
 
 Get Text of a web element.
 
  * **Parameters:** `element` — 
  * **Exceptions:** `Exception` — 
 
-### `public String getText(By by) throws Exception`
+#### `public String getText(By by) throws Exception`
 
 Get Text of an element located by.
 
  * **Parameters:** `by` — 
  * **Exceptions:** `Exception` — 
 
-### `public String getAttribute(By by, String attributeName) throws Exception`
+#### `public String getAttribute(By by, String attributeName) throws Exception`
 
 Get Attribute of an element located by.
 
@@ -423,7 +439,7 @@ Get Attribute of an element located by.
    * `attributeName` — 
  * **Exceptions:** `Exception` — 
 
-### `public void setAttributeValue(By by, String attributeName, String value)`
+#### `public void setAttributeValue(By by, String attributeName, String value)`
 
 Sets the value of an attribute.
 
@@ -433,70 +449,70 @@ Sets the value of an attribute.
    * `value` — 
  * **Returns:** Fails on attribute not found or other condition.
 
-### `public void selectFrameByHandle(int frameHandle) throws InterruptedException`
+#### `public void selectFrameByHandle(int frameHandle) throws InterruptedException`
 
 Waits for a frame by handle is available and switch to it.
 
  * **Parameters:** `frameHandle` — 
  * **Exceptions:** `InterruptedException` — 
 
-### `public void selectFrameByLocator(By frameLocator) throws InterruptedException`
+#### `public void selectFrameByLocator(By frameLocator) throws InterruptedException`
 
 Waits for a frame using By reference is available and switch to it.
 
  * **Parameters:** `frameLocator` — 
  * **Exceptions:** `InterruptedException` — 
 
-### `public void selectFrameById(String frameID)`
+#### `public void selectFrameById(String frameID)`
 
 Waits for a frame using frameId (string) is available and switch to it.
 
  * **Parameters:** `frameId` — 
  * **Exceptions:** `InterruptedException` — 
 
-### `public void clickJS(By locator)`
+#### `public void clickJS(By locator)`
 
 Click in a clickable element located using By and bypassing webdriver using js executor.
 
  * **Parameters:** `locator` — 
 
-### `public void clickJS(WebElement element)`
+#### `public void clickJS(WebElement element)`
 
 Click in a clickable web element bypassing webdriver using js executor.
 
  * **Parameters:** `locator` — 
 
-### `public void clickUsingActions(By locator)`
+#### `public void clickUsingActions(By locator)`
 
 Click in a element located using webdriver Actions.
 
  * **Parameters:** `locator` — 
 
-### `public void doubleClick(By locator)`
+#### `public void doubleClick(By locator)`
 
 Double Click in a element located by locator using webdriver Actions. This method doesn't wait for element clickable but visible.
 
  * **Parameters:** `locator` — 
 
-### `public void doubleClick(WebElement webElement)`
+#### `public void doubleClick(WebElement webElement)`
 
 Double Click in a element located by locator using webdriver Actions.
 
  * **Parameters:** `webElement` — 
 
-### `public void mouseOver(By locator)`
+#### `public void mouseOver(By locator)`
 
 MouseOver in a element located using webdriver Actions.
 
  * **Parameters:** `locator` — 
 
-### `public void mouseOut(By locator)`
+#### `public void mouseOut(By locator)`
 
 MouseOut in a element located using webdriver Actions.
 
  * **Parameters:** `locator` — 
 
-### `public void dragAndDrop(WebElement sourceObject, WebElement targetObject)`
+#### `public void dragAndDrop(WebElement sourceObject, WebElement targetObject)`
 
 DragAndDrop sourceObject over targetObject.
 
@@ -504,19 +520,19 @@ DragAndDrop sourceObject over targetObject.
    * `sourceObject` — 
    * `targetObject` — 
 
-### `public void clickAt(By locator, int x, int y)`
+#### `public void clickAt(By locator, int x, int y)`
 
 ClickAt in a clickable element located using By at position (x,y).
 
  * **Parameters:** `locator` — 
 
-### `public void waitForElementPresent(By locator)`
+#### `public void waitForElementPresent(By locator)`
 
 Waits for an element to be present and fail if not found on timeOutInSeconds.
 
  * **Parameters:** `locator` — By of the element.
 
-### `public boolean waitForElementPresent(By locator, long timeout)`
+#### `public boolean waitForElementPresent(By locator, long timeout)`
 
 Waits for an element to be present and not fail if not found on timeout, instead it will return true or false.
 
@@ -525,13 +541,13 @@ Waits for an element to be present and not fail if not found on timeout, instead
    * `timeout` — max time to wait for element to be visible.
  * **Returns:** true if element is visible!!! false if element is not visible.
 
-### `public void waitForElementVisible(By locator)`
+#### `public void waitForElementVisible(By locator)`
 
 Waits for an element to be visible and fail if not found on timeOutInSeconds.
 
  * **Parameters:** `locator` — 
 
-### `public boolean waitForElementVisible(By locator, long timeout)`
+#### `public boolean waitForElementVisible(By locator, long timeout)`
 
 Waits for an element to be visible and not fail if not found on timeout, instead it will return true or false.
 
@@ -540,7 +556,7 @@ Waits for an element to be visible and not fail if not found on timeout, instead
    * `timeout` — max time to wait for element to be visible.
  * **Returns:** true or false depending on finding the element in timeout seconds.
 
-### `public boolean waitForElementVisible(WebElement webElement, long timeout)`
+#### `public boolean waitForElementVisible(WebElement webElement, long timeout)`
 
 Waits for an element to be visible and not fail if not found on timeout, instead it will return true or false.
 
@@ -549,13 +565,13 @@ Waits for an element to be visible and not fail if not found on timeout, instead
    * `timeout` — max time to wait for element to be visible.
  * **Returns:** true or false depending on finding the element in timeout seconds.
 
-### `public void waitForElementVisible(WebElement webElement)`
+#### `public void waitForElementVisible(WebElement webElement)`
 
 Waits for an element to be visible and fail if not found on timeOutInSeconds.
 
  * **Parameters:** `webElement` — 
 
-### `public void waitForTextInElement(String text, By locator)`
+#### `public void waitForTextInElement(String text, By locator)`
 
 Waits for text in element.
 
@@ -564,7 +580,7 @@ Waits for text in element.
    * `locator:` — Locator to element.
  * **Exceptions:** `WebDriverException` — when not found in timeoutInSeconds.
 
-### `public boolean waitForTextInElement(String text, By locator, long timeout)`
+#### `public boolean waitForTextInElement(String text, By locator, long timeout)`
 
 Waits for text in element.
 
@@ -574,46 +590,46 @@ Waits for text in element.
    * `timeout:` — Time to wait for.
  * **Returns:** true if text is found on element before timeout seconds.
 
-### `public void waitForTextInPage(String text)`
+#### `public void waitForTextInPage(String text)`
 
 Waits for text in page to be visible.
 
  * **Parameters:** `text:` — Text to wait for
 
-### `public void clickOKOnAlert()`
+#### `public void clickOKOnAlert()`
 
 Waits for alert present and Clicks OK if present during timeout period.
 
-### `public void clickCancelOnAlert()`
+#### `public void clickCancelOnAlert()`
 
 Waits for alert present and Clicks CANCEL if present during timeout period.
 
-### `public String getTextOfAlert()`
+#### `public String getTextOfAlert()`
 
 Waits for alert present and gets the inner text to a String.
 
  * **Returns:** String
 
-### `public void typeTextOnAlert(String text)`
+#### `public void typeTextOnAlert(String text)`
 
 Writes an string on the alert msg.
 
  * **Parameters:** `text` — 
 
-### `public boolean waitForAlertPresent(long timeOutInSeconds)`
+#### `public boolean waitForAlertPresent(long timeOutInSeconds)`
 
 Waits for alert present during timeOutInSeconds period.
 
  * **Parameters:** `timeOutInSeconds` — 
  * **Returns:** 
 
-### `public void highlightElement(WebElement element)`
+#### `public void highlightElement(WebElement element)`
 
 Highlights WebElement if debug mode is ON.
 
  * **Parameters:** `element` — 
 
-### `public void selectOptionByVisibleText(By selectObject, String VisibleText)`
+#### `public void selectOptionByVisibleText(By selectObject, String VisibleText)`
 
 Selects an option from by using VisibleText.
 
@@ -621,7 +637,7 @@ Selects an option from by using VisibleText.
    * `selectObject` — 
    * `VisibleText` — 
 
-### `public void selectOptionByIndex(By by, int index)`
+#### `public void selectOptionByIndex(By by, int index)`
 
 Selects an option from by using integer index.
 
@@ -629,7 +645,7 @@ Selects an option from by using integer index.
    * `by` — 
    * `index` — 
 
-### `public void selectOptionByValue(By by, String value)`
+#### `public void selectOptionByValue(By by, String value)`
 
 Selects an option from by using current value.
 
@@ -637,82 +653,82 @@ Selects an option from by using current value.
    * `by` — 
    * `value` — 
 
-### `public void waitForPageToLoad()`
+#### `public void waitForPageToLoad()`
 
 Waits for a a full page load by reading document.readyState.
 
-### `public void waitForElementInvisibility(By element)`
+#### `public void waitForElementInvisibility(By element)`
 
 Waits till element by is invisible.
 
  * **Parameters:** `element` — 
 
-### `public void waitForElementInvisibility(WebElement element)`
+#### `public void waitForElementInvisibility(WebElement element)`
 
 Waits till element by is invisible.
 
  * **Parameters:** `element` — 
 
-### `public void back()`
+#### `public void back()`
 
 Move back a single "item" in the browser's history.
 
-### `public void forward()`
+#### `public void forward()`
 
 Move a single "item" forward in the browser's history. Does nothing if we are on the latest page viewed.
 
-### `public void to(String url)`
+#### `public void to(String url)`
 
 Load a new web page in the current browser window. This is done using an HTTP GET operation, and the method will block until the load is complete. This will follow redirects issued either by the server or as a meta-redirect from within the returned HTML. Should a meta-redirect "rest" for any duration of time, it is best to wait until this timeout is over, since should the underlying page change whilst your test is executing the results of future calls against this interface will be against the freshly loaded page.
 
  * **Parameters:** `url` — The URL to load. It is best to use a fully qualified URL
 
-### `public void to(URL url)`
+#### `public void to(URL url)`
 
 Overloaded version of {@link #to(String)} that makes it easy to pass in a URL.
 
  * **Parameters:** `url` — URL
 
-### `public void refresh()`
+#### `public void refresh()`
 
 Refresh the current page
 
-### `public void addCookie(Cookie cookie)`
+#### `public void addCookie(Cookie cookie)`
 
 Add a specific cookie. If the cookie's domain name is left blank, it is assumed that the cookie is meant for the domain of the current document.
 
  * **Parameters:** `cookie` — The cookie to add.
 
-### `public void deleteCookieNamed(String name)`
+#### `public void deleteCookieNamed(String name)`
 
 Delete the named cookie from the current domain. This is equivalent to setting the named cookie's expiry date to some time in the past.
 
  * **Parameters:** `name` — The name of the cookie to delete
 
-### `public void deleteCookie(Cookie cookie)`
+#### `public void deleteCookie(Cookie cookie)`
 
 Delete a cookie from the browser's "cookie jar". The domain of the cookie will be ignored.
 
  * **Parameters:** `cookie` — nom nom nom
 
-### `public void deleteAllCookies()`
+#### `public void deleteAllCookies()`
 
 Delete all the cookies for the current domain.
 
-### `public Set<Cookie> getCookies()`
+#### `public Set<Cookie> getCookies()`
 
 Get all the cookies for the current domain. This is the equivalent of calling "document.cookie" and parsing the result
 
  * **Returns:** A Set of cookies for the current domain.
 
-### `public Cookie getCookieNamed(String name)`
+#### `public Cookie getCookieNamed(String name)`
 
 Get a cookie with a given name.
 
  * **Parameters:** `name` — the name of the cookie
  * **Returns:** the cookie, or null if no cookie with the given name is present
 
-### `public Timeouts implicitlyWait(long time, TimeUnit unit)`
+#### `public Timeouts implicitlyWait(long time, TimeUnit unit)`
 
 Specifies the amount of time the driver should wait when searching for an element if it is not immediately present. When searching for a single element, the driver should poll the page until the element has been found, or this timeout expires before throwing a {@link NoSuchElementException}. When searching for multiple elements, the driver should poll the page until at least one element has been found or this timeout has expired.
 
@@ -723,7 +739,7 @@ Increasing the implicit wait timeout should be used judiciously as it will have 
    * `unit` — The unit of measure for {@code time}.
  * **Returns:** A self reference.
 
-### `public Timeouts setScriptTimeout(long time, TimeUnit unit)`
+#### `public Timeouts setScriptTimeout(long time, TimeUnit unit)`
 
 Sets the amount of time to wait for an asynchronous script to finish execution before throwing an error. If the timeout is negative, then the script will be allowed to run indefinitely.
 
@@ -733,7 +749,7 @@ Sets the amount of time to wait for an asynchronous script to finish execution b
  * **Returns:** A self reference.
  * **See also:** JavascriptExecutor#executeAsyncScript(String, Object...)
 
-### `public Timeouts pageLoadTimeout(long time, TimeUnit unit)`
+#### `public Timeouts pageLoadTimeout(long time, TimeUnit unit)`
 
 Sets the amount of time to wait for a page load to complete before throwing an error. If the timeout is negative, page loads can be indefinite.
 
@@ -742,7 +758,7 @@ Sets the amount of time to wait for a page load to complete before throwing an e
    * `unit` — The unit of time.
  * **Returns:** A Timeouts interface.
 
-### `public WebDriver switchToFrame(int index)`
+#### `public WebDriver switchToFrame(int index)`
 
 Select a frame by its (zero-based) index. Selecting a frame by index is equivalent to the JS expression window.frames[index] where "window" is the DOM window represented by the current context. Once the frame has been selected, all subsequent calls on the WebDriver interface are made to that frame.
 
@@ -750,7 +766,7 @@ Select a frame by its (zero-based) index. Selecting a frame by index is equivale
  * **Returns:** This driver focused on the given frame
  * **Exceptions:** `NoSuchFrameException` — If the frame cannot be found
 
-### `public WebDriver switchToFrame(String nameOrId)`
+#### `public WebDriver switchToFrame(String nameOrId)`
 
 Select a frame by its name or ID. Frames located by matching name attributes are always given precedence over those matched by ID.
 
@@ -762,7 +778,7 @@ Select a frame by its name or ID. Frames located by matching name attributes are
  * **Returns:** This driver focused on the given frame
  * **Exceptions:** `NoSuchFrameException` — If the frame cannot be found
 
-### `public WebDriver switchToFrame(WebElement frameElement)`
+#### `public WebDriver switchToFrame(WebElement frameElement)`
 
 Select a frame using its previously located {@link WebElement}.
 
@@ -775,13 +791,13 @@ Select a frame using its previously located {@link WebElement}.
    * `StaleElementReferenceException` — If the WebElement has gone stale.
  * **See also:** WebDriver#findElement(By)
 
-### `public WebDriver switchToParentFrame()`
+#### `public WebDriver switchToParentFrame()`
 
 Change focus to the parent context. If the current context is the top level browsing context, the context remains unchanged.
 
  * **Returns:** This driver focused on the parent frame
 
-### `public WebDriver switchToWindow(String nameOrHandle)`
+#### `public WebDriver switchToWindow(String nameOrHandle)`
 
 Switch the focus of future commands for this driver to the window with the given name/handle.
 
@@ -791,13 +807,13 @@ Switch the focus of future commands for this driver to the window with the given
  * **Returns:** This driver focused on the given window
  * **Exceptions:** `NoSuchWindowException` — If the window cannot be found
 
-### `public WebDriver switchToDefaultContent()`
+#### `public WebDriver switchToDefaultContent()`
 
 Selects either the first frame on the page, or the main document when a page contains iframes.
 
  * **Returns:** This driver focused on the top window/first frame.
 
-### `public WebElement switchToActiveElement()`
+#### `public WebElement switchToActiveElement()`
 
 Switches to the element that currently has focus within the document currently "switched to", or the body element if this cannot be detected. This matches the semantics of calling "document.activeElement" in Javascript.
 
@@ -807,41 +823,41 @@ Switches to the element that currently has focus within the document currently "
 
      detected.
 
-### `public Alert switchToAlert()`
+#### `public Alert switchToAlert()`
 
 Switches to the currently active modal dialog for this particular driver instance.
 
  * **Returns:** A handle to the dialog.
  * **Exceptions:** `NoAlertPresentException` — If the dialog cannot be found
 
-### `public List<String> getAvailableEngines()`
+#### `public List<String> getAvailableEngines()`
 
 All available engines on the machine. To use an engine, it has to be activated.
 
  * **Returns:** list of available IME engines.
  * **Exceptions:** `ImeNotAvailableException` — if the host does not support IME.
 
-### `public String getActiveEngine()`
+#### `public String getActiveEngine()`
 
 Get the name of the active IME engine. The name string is platform-specific.
 
  * **Returns:** name of the active IME engine.
  * **Exceptions:** `ImeNotAvailableException` — if the host does not support IME.
 
-### `public boolean isActivated()`
+#### `public boolean isActivated()`
 
 Indicates whether IME input active at the moment (not if it's available).
 
  * **Returns:** true if IME input is available and currently active, false otherwise.
  * **Exceptions:** `ImeNotAvailableException` — if the host does not support IME.
 
-### `public void deactivate()`
+#### `public void deactivate()`
 
 De-activate IME input (turns off the currently activated engine). Note that getActiveEngine may still return the name of the engine but isActivated will return false.
 
  * **Exceptions:** `ImeNotAvailableException` — if the host does not support IME.
 
-### `public void activateEngine(String engine)`
+#### `public void activateEngine(String engine)`
 
 Make an engines that is available (appears on the list returned by getAvailableEngines) active. After this call, the only loaded engine on the IME daemon will be this one and the input sent using sendKeys will be converted by the engine. Note that this is a platform-independent method of activating IME (the platform-specific way being using keyboard shortcuts).
 
@@ -854,39 +870,39 @@ Make an engines that is available (appears on the list returned by getAvailableE
 
      for other reasons.
 
-### `public void setWindowSize(Dimension targetSize)`
+#### `public void setWindowSize(Dimension targetSize)`
 
 Set the size of the current window. This will change the outer window dimension, not just the view port, synonymous to window.resizeTo() in JS.
 
  * **Parameters:** `targetSize` — The target size.
 
-### `public void setPosition(Point targetPosition)`
+#### `public void setPosition(Point targetPosition)`
 
 Set the position of the current window. This is relative to the upper left corner of the screen, synonymous to window.moveTo() in JS.
 
  * **Parameters:** `targetPosition` — The target position of the window.
 
-### `public Dimension getCurrentWindowSize()`
+#### `public Dimension getCurrentWindowSize()`
 
 Get the size of the current window. This will return the outer window dimension, not just the view port.
 
  * **Returns:** The current window size.
 
-### `public Point getPosition()`
+#### `public Point getPosition()`
 
 Get the position of the current window, relative to the upper left corner of the screen.
 
  * **Returns:** The current window position.
 
-### `public void maximize()`
+#### `public void maximize()`
 
 Maximizes the current window if it is not already maximized
 
-### `public void fullscreen()`
+#### `public void fullscreen()`
 
 Fullscreen the current window if it is not already fullscreen
 
-### `@Beta`
+#### `@Beta`
 
 LOGS: Gets the {@link Logs} interface used to fetch different types of logs.
 
@@ -896,7 +912,7 @@ To set the logging preferences {@link LoggingPreferences}.
 
  * **Returns:** A Logs interface.
 
-### `public LogEntries getLogEntries(String logType)`
+#### `public LogEntries getLogEntries(String logType)`
 
 Fetches available log entries for the given log type.
 
@@ -907,19 +923,19 @@ For more info on enabling logging, look at {@link LoggingPreferences}.
  * **Parameters:** `logType` — The log type.
  * **Returns:** Available log entries for the specified log type.
 
-### `public Set<String> getAvailableLogTypes()`
+#### `public Set<String> getAvailableLogTypes()`
 
 Queries for available log types.
 
  * **Returns:** A set of available log types.
 
-### `public Set<String> getWindowHandles()`
+#### `public Set<String> getWindowHandles()`
 
 Obtains a set of handles for all the current windows.
 
  * **Returns:** 
 
-### `public String getWebElementIdentification(WebElement element)`
+#### `public String getWebElementIdentification(WebElement element)`
 
 Get a simplified string to represent a WebElement.
 
