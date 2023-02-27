@@ -7,9 +7,20 @@ Markito is a Selenium/Appium Webdriver wrapper written in Java to make easiest:
    * Automator can run SAME script for NATIVE (or HYBRYD) App for Windows, Android and iOS. _v0.8_
 
 **2. Make coding simple, maintainable, concise and readable.**
-   *  This wrapper has been designed to extend script style using [Selenese](https://ui.vision/rpa/docs/selenium-ide) alike commands. Similar ideas can be found on framework [Helium](https://github.com/mherrmann/selenium-python-helium) and [Easyium](https://pypi.org/project/easyium/) for Python.
-   *  Simplified timeout management.
-      * W3C webdriver standard provides timeout management at session level, page level, JS script level and element level (implicit and explicit). Markito uses a single implicit timeout parameter to set all levels. _Implemented in v0.7_
+   * Automator can write test cases using script style in the form [command, element] 
+
+   This wrapper has been designed to extend script style using [Selenese](https://ui.vision/rpa/docs/selenium-ide) alike commands. Similar ideas can be found on framework [Helium](https://github.com/mherrmann/selenium-python-helium) and [Easyium](https://pypi.org/project/easyium/) for Python.
+
+   * Automator can use a simplified timeout management. 
+   
+W3C webdriver standard provides timeout management at session level, page level, JS script level and element level (implicit and explicit). Markito uses a single implicit timeout parameter to set all levels. _Implemented in v0.7_
+
+   * Automator can use extensions to webdriver and appium driver: 
+
+>>  **Access shadow elements**: Selenium 3.14 does not support to search for elements in shadows roots.   Markito incorporates the usage of sukgu's automation library [shadow-automation-selenium](https://github.com/sukgu/shadow-automation-selenium/wiki) to add this support.
+
+>>  **Web add ons**: Webdriver provides some very generic functionality to drive a web browser, however some common tasks, does not have a method, instead you have to write it down.   Examples includes `DragAndDrop`, `Click an element using Javascript to bypass visibility issues`, `getWindowHandleByTitle`.  Markito adds some extra methods to make you productive. Read more in [Documentation](https://github.com/mguerrer/Markito/wiki/6-MarkitoWebApp-methods)
+
 
 **3. Improved maintenance and usage through:**
    * Isolation of test code from changes on Java, Selenium and Appium frameworks providing an extra layer of abstraction.
